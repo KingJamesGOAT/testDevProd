@@ -24,7 +24,7 @@
             <div class="h-16 flex items-center justify-between">
                 <div class="flex items-center gap-4">
                     <a href="{{ url('/') }}" class="block hover:opacity-80 transition">
-                        {{ config('app.name') }}
+                        {{ config('app.name') }} steve
                     </a>
                     <a href="{{ url('/posts') }}"
                         class="block bg-teal-700 dark:bg-purple-900 px-3 py-1 rounded-md hover:bg-teal-800 dark:hover:bg-purple-800">
